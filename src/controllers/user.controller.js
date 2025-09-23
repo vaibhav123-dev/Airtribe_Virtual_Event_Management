@@ -1,6 +1,6 @@
 import User from "../models/user.model.js";
-import { ApiResponse } from "../utils/apiResponse.js";
-import { ApiError } from "../utils/apiError.js";
+import { ApiResponse } from "../utils/ApiResponse.js";
+import { ApiError } from "../utils/ApiError.js";
 import userValidationSchema from "../validations/user.validation.js";
 import HTTP_STATUS from "../constants/constant.js";
 

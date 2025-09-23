@@ -1,7 +1,7 @@
 import HTTP_STATUS from "../constants/constant.js";
 import Event from "../models/event.model.js";
-import { ApiError } from "../utils/apiError.js";
-import { ApiResponse } from "../utils/apiResponse.js";
+import { ApiError } from "../utils/ApiError.js";
+import { ApiResponse } from "../utils/ApiResponse.js";
 import sendEventRegistrationEmail from "../utils/emailService.js";
 import eventValidationSchema from "../validations/event.validation.js";
 

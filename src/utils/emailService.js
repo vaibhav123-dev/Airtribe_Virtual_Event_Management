@@ -1,7 +1,7 @@
 import nodemailer from "nodemailer";
 import dotenv from "dotenv";
 import { formatDateTime } from "./helper.js";
-import { ApiError } from "./apiError.js";
+import { ApiError } from "./ApiError.js";
 dotenv.config();
 
 const transporter = nodemailer.createTransport({
